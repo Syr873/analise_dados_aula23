@@ -1,3 +1,4 @@
+# pip install polars
 import polars as pl 
 from datetime import datetime
 
